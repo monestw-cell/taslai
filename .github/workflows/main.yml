@@ -1,0 +1,18 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch: # يسمح لك بتشغيل العملية يدوياً من تبويب Actions
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Build APK with PWABuilder
+        uses: docker://pwabuilder/pwabuilder-cloudapk:latest
+        with:
+          args: --url https://YOUR_GITHUB_PAGES_URL --signing-key ${{ secrets.SIGNING_KEY }} --signing-key-password ${{ secrets.SIGNING_KEY_PASSWORD }}
