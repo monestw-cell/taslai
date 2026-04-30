@@ -1,0 +1,41 @@
+{
+  "id": "com.tasali.app",
+  "name": "تسالي",
+  "short_name": "تسالي",
+  "description": "ألعاب جماعية للجلسات — تعمل بدون إنترنت",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1a1030",
+  "theme_color": "#1a1030",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["games", "entertainment", "social"],
+  "icons": [
+    {
+      "src": "https://media.base44.com/images/public/69f31ccd81bf09ab8a2f3d46/73b9b39c2_generated_image.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://media.base44.com/images/public/69f31ccd81bf09ab8a2f3d46/73b9b39c2_generated_image.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "عبّرلي",
+      "url": "/setup",
+      "description": "ابدأ لعبة عبّرلي"
+    },
+    {
+      "name": "صندوق التصويت",
+      "url": "/setup",
+      "description": "ابدأ صندوق التصويت"
+    }
+  ]
+}
